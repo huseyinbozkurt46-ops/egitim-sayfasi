@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hüseyin Bozkurt eğitim sayfası</title>
+<meta name="claude:search" content="İlkokul öğrencileri için hazırlanmış, renkli ve baskıya hazır ders materyallerini sınıf sınıf sunan sade bir eğitim sayfası. Ziyaretçi sınıf sekmesini seçer, derse göre materyalleri görür ve her PDF'i açıp yazdırabilir. Beyaz zemin, koyu yazı, kırmızı vurgu ve küçük kapak resimleri olan bir materyal arşivi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12161c);--ink:light-dark(#18202b,#eef1f5);--soft:light-dark(#5b6674,#a7b0bc);--line:light-dark(#e6e8ec,#2a313b);--card:light-dark(#ffffff,#1a2029);--tint:light-dark(#f5f6f8,#171c24);--acc:#e2493a;--acc-ink:light-dark(#c73a2c,#ff7a6b);--sun:#ffc83d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:16px}
+.brand{font-weight:600;font-size:17px;display:flex;align-items:center;gap:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--acc);flex:none}
+.top small{color:var(--soft);font-size:14px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(32px,6vw,80px)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 18px;font-weight:700;letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--soft);max-width:34em;margin:0 0 24px}
+.facts{display:flex;flex-wrap:wrap;gap:28px}
+.facts b{display:block;font-size:30px;line-height:1.1;font-weight:700}
+.facts span{color:var(--soft);font-size:14px}
+.art svg{width:100%;height:auto;display:block}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav.tabs a{flex:none;text-decoration:none;padding:10px 18px;min-height:44px;display:flex;align-items:center;border-radius:999px;font-weight:500;color:var(--soft)}
+nav.tabs a:hover{color:var(--ink);background:var(--tint)}
+nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main .wrap{padding-block:clamp(28px,4vw,56px)}
+.grade h2{font-size:clamp(28px,3.5vw,38px);line-height:1.1;margin:0 0 6px}
+.grade>p{color:var(--soft);margin:0 0 22px}
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 36px}
+.subnav a{text-decoration:none;font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.subnav a:hover{border-color:var(--ink)}
+section.subj{margin-bottom:44px}
+section.subj h3{font-size:22px;margin:0 0 16px;display:flex;align-items:baseline;gap:10px}
+section.subj h3 span{font-size:14px;color:var(--soft);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .th{background:var(--tint);aspect-ratio:4/3;overflow:hidden;display:flex;justify-content:center;padding:16px 16px 0}
+.card .th img{width:72%;height:auto;align-self:flex-start;border-radius:6px 6px 0 0;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h4{margin:0;font-size:17px;line-height:1.3}
+.card p{margin:0;color:var(--soft);font-size:14px}
+.card .meta{font-size:13px;color:var(--soft)}
+.btn{margin-top:auto;align-self:flex-start;text-decoration:none;background:var(--acc);color:#fff;font-weight:600;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;border-radius:10px;margin-top:12px}
+.btn:hover{background:#c73a2c}
+.soon{border:1px dashed var(--line);border-radius:18px;padding:clamp(24px,4vw,44px);background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.soon h3{margin:0 0 8px;font-size:22px}
+.soon p{margin:0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.soon .big{font-size:64px;font-weight:700;line-height:1;color:var(--acc-ink)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:420px}.soon{grid-template-columns:minmax(0,1fr)}.soon .big{display:none}.top small{display:none}}
+</style>
+</head>
+<body>
+<header class="top band"><div class="wrap">
+  <div class="brand"><span class="dot"></span>Hüseyin Bozkurt</div>
+  <small>İlkokul ders materyalleri</small>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Sınıfta kullanmaya hazır ders materyalleri</h1>
+    <p class="lead">İlkokul öğrencileri için hazırladığım konu anlatımları, posterler, çalışma kâğıtları ve kes yapıştır etkinlikleri. Hepsi renkli, A4 boyutunda ve yazdırmaya hazır.</p>
+    <div class="facts" id="facts"></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 480 360">
+      <ellipse cx="250" cy="330" rx="200" ry="14" fill="currentColor" opacity=".08"/>
+      <g transform="rotate(-6 200 180)">
+        <rect x="90" y="40" width="200" height="270" rx="6" fill="#ffffff" stroke="#d9dde3"/>
+        <rect x="90" y="40" width="200" height="60" rx="6" fill="#e2493a"/>
+        <rect x="90" y="80" width="200" height="20" fill="#e2493a"/>
+        <rect x="110" y="58" width="110" height="12" rx="6" fill="#fff" opacity=".9"/>
+        <rect x="110" y="118" width="160" height="8" rx="4" fill="#cfd5dd"/>
+        <rect x="110" y="134" width="130" height="8" rx="4" fill="#cfd5dd"/>
+        <circle cx="140" cy="190" r="26" fill="#ffc83d"/>
+        <rect x="180" y="172" width="90" height="8" rx="4" fill="#cfd5dd"/>
+        <rect x="180" y="188" width="70" height="8" rx="4" fill="#cfd5dd"/>
+        <rect x="110" y="236" width="70" height="52" rx="8" fill="#dfe9ff"/>
+        <rect x="190" y="236" width="80" height="52" rx="8" fill="#ffe7e3"/>
+      </g>
+      <g transform="rotate(5 330 190)">
+        <rect x="230" y="70" width="190" height="250" rx="6" fill="#ffffff" stroke="#d9dde3"/>
+        <rect x="250" y="92" width="120" height="14" rx="7" fill="#18202b"/>
+        <rect x="250" y="120" width="150" height="8" rx="4" fill="#cfd5dd"/>
+        <rect x="250" y="136" width="120" height="8" rx="4" fill="#cfd5dd"/>
+        <g fill="none" stroke="#18202b" stroke-width="2" stroke-dasharray="6 5">
+          <rect x="250" y="164" width="68" height="68" rx="6"/>
+          <rect x="332" y="164" width="68" height="68" rx="6"/>
+        </g>
+        <circle cx="284" cy="198" r="18" fill="#ffc83d"/>
+        <path d="M352 214 l14-30 14 30z" fill="#e2493a"/>
+        <rect x="250" y="252" width="150" height="8" rx="4" fill="#cfd5dd"/>
+        <rect x="250" y="268" width="110" height="8" rx="4" fill="#cfd5dd"/>
+      </g>
+      <g transform="rotate(-38 400 290)">
+        <rect x="330" y="282" width="150" height="18" rx="3" fill="#ffc83d"/>
+        <rect x="330" y="282" width="150" height="6" fill="#ffd970"/>
+        <rect x="318" y="282" width="16" height="18" rx="3" fill="#e2493a"/>
+        <rect x="334" y="282" width="10" height="18" fill="#c9ced6"/>
+        <path d="M480 282 l26 9 -26 9z" fill="#f3d3a6"/>
+        <path d="M496 288 l10 3 -10 3z" fill="#18202b"/>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<nav class="tabs band" aria-label="Sınıflar"><div class="wrap" id="tabs"></div></nav>
+
+<main class="band"><div class="wrap" id="view"></div></main>
+
+<footer class="band"><div class="wrap">
+  <span>Hüseyin Bozkurt · İlkokul sınıf öğretmeni</span>
+  <span>Materyaller PDF olarak açılır; tarayıcınızdan indirip yazdırabilirsiniz.</span>
+</div></footer>
+
+<script>
+{
+const grades = [
+  {id:'sinif-1', name:'1. Sınıf', subjects:['Türkçe','Matematik','Hayat Bilgisi']},
+  {id:'sinif-2', name:'2. Sınıf', subjects:['Türkçe','Matematik','Hayat Bilgisi']},
+  {id:'sinif-3', name:'3. Sınıf', subjects:['Türkçe','Matematik','Hayat Bilgisi','Fen Bilimleri']},
+  {id:'sinif-4', name:'4. Sınıf', subjects:['Türkçe','Matematik','Fen Bilimleri','Sosyal Bilgiler','İnsan Hakları, Yurttaşlık ve Demokrasi','Trafik Güvenliği']}
+];
+const items = [
+  {g:'sinif-4', s:'Türkçe', t:'Deyim kartları', d:'Resimli deyim kartları, anlamları ve deyim etkinlikleri.', p:5, f:'deyimler-kartlari'},
+  {g:'sinif-4', s:'Türkçe', t:'Erdemler: okuma ve eş anlamlı kelimeler', d:'Paylaşma, yardımlaşma ve emek üzerine okuma metni, sorular ve eş anlamlı kelime çalışmaları.', p:9, f:'erdemler-okuma-es-anlamlilar'},
+  {g:'sinif-4', s:'Türkçe', t:'Gerçek, mecaz ve terim anlam, bağlaçlar', d:'Millî kültür ünitesi için konu anlatımı, örnekler ve alıştırmalar.', p:8, f:'turkce-milli-kultur-anlam-baglac'},
+  {g:'sinif-4', s:'Matematik', t:'Bölme işlemi', d:'Bölme nedir, terimleri, adım adım bölme, alıştırmalar ve problemler.', p:9, f:'bolme-poster-alistirma-problemler'},
+  {g:'sinif-4', s:'Fen Bilimleri', t:'Mıknatıs nedir, neleri çeker?', d:'Konu posteri, deney föyü ve çıkış kartı.', p:9, f:'miknatislar-poster-deney-cikis-karti'},
+  {g:'sinif-4', s:'Fen Bilimleri', t:'Mıknatıslar: kes, katla, yapıştır', d:'Deftere yapıştırılan katlamalı etkinlik, pekiştirme sayfası ve cevap anahtarı.', p:4, f:'miknatislar-kes-yapistir'},
+  {g:'sinif-4', s:'Sosyal Bilgiler', t:'Doğal ve beşerî unsurlar', d:'Çevremizdeki doğal ve insan yapımı unsurlar: konu anlatımı ve etkinlikler.', p:8, f:'dogal-beseri-unsurlar'},
+  {g:'sinif-4', s:'Sosyal Bilgiler', t:'Hava durumu ve gözlem', d:'Hava durumu ile iklim farkı, ölçme araçları ve gözlem çizelgesi.', p:8, f:'hava-durumu-gozlem'},
+  {g:'sinif-4', s:'Sosyal Bilgiler', t:'3. ünite tekrar kâğıdı', d:'Yönler, harita ve ünitenin özeti ile tekrar soruları.', p:7, f:'4-sinif-sosyal-3-unite-tekrar-kagidi'},
+  {g:'sinif-4', s:'İnsan Hakları, Yurttaşlık ve Demokrasi', t:'Farklılıklara saygı', d:'Farklılık nedir, farklılıklara saygı ve etkinlikler.', p:7, f:'insan-haklari-farkliliklara-saygi'},
+  {g:'sinif-4', s:'Trafik Güvenliği', t:'Ulaşım araçları', d:'Dört ulaşım yolu, araçların özellikleri ve kes yapıştır etkinliği.', p:7, f:'ulasim-araclari-kes-yapistir'},
+  {g:'sinif-4', s:'Trafik Güvenliği', t:'Geçiş üstünlüğü', d:'Önce geçen taşıtlar, onlara nasıl yol verilir ve etkinlikler.', p:7, f:'trafik-gecis-ustunlugu'}
+];
+const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug = s => s.toLowerCase().replace(/ı/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ç/g,'c').replace(/î/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+
+const pages = items.reduce((a,i)=>a+i.p,0);
+const subs = new Set(items.map(i=>i.s)).size;
+document.getElementById('facts').innerHTML =
+  [[items.length,'materyal'],[pages,'sayfa'],[subs,'ders']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+
+const tabs = document.getElementById('tabs');
+tabs.innerHTML = grades.map(g=>`<a href="#${g.id}" id="tab-${g.id}">${esc(g.name)}</a>`).join('');
+
+const card = i => `<article class="card">
+  <div class="th"><img src="kapak/${i.f}.jpg" alt="${esc(i.t)} ilk sayfası" loading="lazy" width="360" height="509"></div>
+  <div class="bd">
+    <h4>${esc(i.t)}</h4>
+    <p>${esc(i.d)}</p>
+    <span class="meta">${i.p} sayfa · A4 renkli PDF</span>
+    <a class="btn" href="dosyalar/${i.f}.pdf" target="_blank" rel="noopener">Aç ve yazdır</a>
+  </div>
+</article>`;
+
+const view = document.getElementById('view');
+function render(){
+  let id = location.hash.slice(1);
+  const g = grades.find(x=>x.id===id) || grades[3];
+  for (const x of grades) {
+    const a = document.getElementById('tab-'+x.id);
+    if (x===g) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  }
+  const mine = items.filter(i=>i.g===g.id);
+  if (!mine.length) {
+    view.innerHTML = `<div class="grade"><h2>${esc(g.name)}</h2><p>Bu sınıfın materyalleri hazırlanıyor.</p>
+      <div class="soon"><div><h3>Yakında burada</h3><p>Bu sınıf için hazırlanan materyaller ders ders bu sekmeye eklenecek.</p>
+      <div class="chips">${g.subjects.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>
+      <div class="big">${esc(g.name.split('.')[0])}</div></div></div>`;
+    return;
+  }
+  const present = g.subjects.filter(s=>mine.some(i=>i.s===s));
+  view.innerHTML = `<div class="grade"><h2>${esc(g.name)}</h2>
+    <p>${mine.length} materyal, ${present.length} ders. Her dosya PDF olarak açılır.</p>
+    <div class="subnav">${present.map(s=>`<a href="#${g.id}" data-to="${slug(s)}">${esc(s)}</a>`).join('')}</div>
+    ${present.map(s=>{const list=mine.filter(i=>i.s===s);return `<section class="subj" id="ders-${slug(s)}"><h3>${esc(s)} <span>${list.length} materyal</span></h3><div class="grid">${list.map(card).join('')}</div></section>`}).join('')}
+  </div>`;
+}
+view.addEventListener('click', e=>{
+  const a = e.target.closest('a[data-to]');
+  if (!a) return;
+  e.preventDefault();
+  document.getElementById('ders-'+a.dataset.to)?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+addEventListener('hashchange', ()=>{render(); window.scrollTo({top: document.querySelector('nav.tabs').offsetTop});});
+render();
+}
+</script>
+</body>
+</html>
