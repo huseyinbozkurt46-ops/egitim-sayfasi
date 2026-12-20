@@ -309,7 +309,7 @@
     an.forEach(function (a) {
       var cls = a.oran < 0.4 ? 'k' : a.oran < 0.7 ? 's' : 'y';
       h += '<div class="satir" style="margin:5px 0;flex-wrap:nowrap"><b style="width:30px">' + a.no + '</b><span class="soluk" style="width:22px">' + (a.anahtar || '–') + '</span><div class="cubuk ' + cls + '"><i style="width:' + (a.oran * 100).toFixed(0) + '%"></i></div><span style="width:40px;text-align:right;font-weight:800">%' + (a.oran * 100).toFixed(0) + '</span>' +
-        '<span class="soluk" style="width:92px;font-size:12px">' + (a.cokYanlis ? 'çok seçilen: ' + a.cokYanlis : '') + '</span></div>' + (a.kazanim ? '<div class="soluk" style="margin:-4px 0 4px 56px;font-size:12px">' + esc(a.kazanim) + '</div>' : '');
+        '<span class="soluk" style="width:92px;font-size:12px">' + (a.cokYanlis ? 'çok seçilen: ' + (a.cokYanlis === '*' ? 'iki şık' : a.cokYanlis) : '') + '</span></div>' + (a.kazanim ? '<div class="soluk" style="margin:-4px 0 4px 56px;font-size:12px">' + esc(a.kazanim) + '</div>' : '');
     });
     h += '</div>';
     var kaz = kazanimOzet(an);
