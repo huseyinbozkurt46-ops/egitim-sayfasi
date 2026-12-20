@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7B5CE6">
+<title>OkuPuan · Optik Okuyucu</title>
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<header class="ust">
+  <button class="geri" id="geriBtn" aria-label="Geri" hidden>‹</button>
+  <div class="logo"><img src="img/ikon.svg" alt=""><span>OkuPuan</span></div>
+  <div class="ust-bilgi" id="ustBilgi"></div>
+</header>
+<main id="ekran"></main>
+<nav class="alt" id="altMenu">
+  <button data-git="sinavlar" class="aktif"><span>📝</span>Sınavlar</button>
+  <button data-git="siniflar"><span>👧</span>Sınıflar</button>
+  <button data-git="ayarlar"><span>⚙️</span>Ayarlar</button>
+</nav>
+<div id="modal" class="modal" hidden></div>
+<div id="bildirim" class="bildirim" hidden></div>
+<input type="file" id="dosyaGir" accept="image/*" capture="environment" hidden>
+<script src="js/layout.js"></script>
+<script src="js/form.js"></script>
+<script src="js/omr.js"></script>
+<script src="js/xlsx-yaz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
