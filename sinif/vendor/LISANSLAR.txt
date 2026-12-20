@@ -1,0 +1,2 @@
+vendor/tf.min.js : TensorFlow.js 4.22.0, Apache License 2.0, https://github.com/tensorflow/tfjs
+model/ : NSFWJS MobileNetV2 modeli (nsfwjs 4.3.0), MIT License, https://github.com/infinitered/nsfwjs
