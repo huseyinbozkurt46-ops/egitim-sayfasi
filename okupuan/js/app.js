@@ -135,8 +135,14 @@
       '<label class="alan">Yanlışlar doğruyu götürsün mü?</label><select class="g" id="ceza">' +
       [[0, 'Hayır'], [4, '4 yanlış 1 doğruyu götürür'], [3, '3 yanlış 1 doğruyu götürür']].map(function (o) { return '<option value="' + o[0] + '"' + ((s ? +s.ceza : 0) === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select>' +
       '<div id="ozet" class="soluk" style="margin-top:10px"></div>' +
-      '<button class="btn tam" id="kaydet" style="margin-top:14px">' + (s ? 'Kaydet' : 'Sınavı oluştur') + '</button></div>';
+      '<button class="btn tam" id="kaydet" style="margin-top:14px">' + (s ? 'Kaydet' : 'Sınavı oluştur') + '</button>' +
+      (s ? '<button class="btn tehlike tam" id="sinavSil" style="margin-top:10px">Sınavı ve sonuçlarını sil</button>' : '') + '</div>';
     e.innerHTML = h;
+    if (s) $('#sinavSil').onclick = function () {
+      onayla('“' + s.ad + '” sınavı ve okunan ' + sonuclar(s.id).length + ' form silinsin mi? Bu geri alınamaz.', function () {
+        V.sinavlar = V.sinavlar.filter(function (x) { return x.id !== s.id; }); delete V.sonuclar[s.id]; kaydet(); anaGit('sinavlar'); bildir('Sınav silindi.');
+      }, 'Sil');
+    };
     function ozet() {
       var ders = dersleriCoz($('#dersler').value);
       var lay = OPLayout.computeLayout({ options: +$('#secenek').value, sections: ders, questions: +$('#soru').value });
